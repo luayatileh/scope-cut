@@ -1,0 +1,16 @@
+{
+  "name": "Scope Cut",
+  "short_name": "Scope Cut",
+  "description": "Learn to edit laparoscopic surgery videos, one level at a time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06222e",
+  "theme_color": "#06222e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
